@@ -1,0 +1,7 @@
+- [OAM notes in GitHub](https://github.com/hotosm/OpenAerialMap) 
+- [Drazen’s high level technical design](https://dodobas.github.io/OpenAerialMap) 
+- [Community brainstorming session](https://hackpad.com/OpenAerialMap-Community-Brainstorms-s7WBGaqsG7x) 
+- [2010 Schuyler Erle and Chris Schmidt’s work sponsored by MapQuest](https://github.com/oam/oam) 
+- [OSGEO OAM page](http://oam.osgeo.org)  (related to the above)
+- [2014 HIF funding](http://www.humanitarianinnovation.org/large-project/OpenAerialMap) 
+- [OAM page on OSM Wiki](http://wiki.openstreetmap.org/wiki/OpenAerialMap) 
