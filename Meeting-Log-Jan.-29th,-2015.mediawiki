@@ -1,0 +1,257 @@
+= #hot: OpenAerialMap Meeting Jan 29 2015 =
+
+Meeting started at 18:01:10 UTC. 
+Meeting ended at 19:46:37 UTC.
+
+
+== Meeting Links ==
+
+* ''LINK:'' https://docs.google.com/document/d/1WNnh7P_AJotQoP1Z7gWLg8te0xn6JsZjtGv16zM9jnk/edit?usp=sharing  
+* ''LINK:'' https://github.com/hotosm/OpenAerialMap  
+* ''LINK:'' http://libra.developmentseed.org/  
+* ''LINK:'' http://www.developmentseed.org/blog/2015/01/22/announcing-libra/  
+* ''LINK:'' https://earthdata.nasa.gov/labs/worldview/  
+
+== People present (lines said) ==
+
+* Cristiano (103)
+* wildintellect (95)
+* BlakeGirardot (30)
+* Fraank (4)
+
+
+== IRC Log ==
+
+
+''Jan 29 19:01:10'' '''Cristiano:''' Good morning/evening everyone!<br />
+''Jan 29 19:01:18'' '''Fraank:''' Morning<br />
+''Jan 29 19:01:26'' '''wildintellect:''' hello<br />
+''Jan 29 19:01:28'' '''BlakeGirardot:''' Hi<br />
+''Jan 29 19:01:58'' '''Cristiano:''' Thank you for coming today. Blake offered to do the log work<br />
+''Jan 29 19:02:37'' '''Cristiano:''' We also have a draft agenda as a Google Doc<br />
+''Jan 29 19:02:59'' '''Cristiano:''' feel free to add anything you would like to discuss today<br />
+''Jan 29 19:03:09'' '''Cristiano:''' and add any comment<br />
+''Jan 29 19:03:11'' '''BlakeGirardot:''' https://docs.google.com/document/d/1WNnh7P_AJotQoP1Z7gWLg8te0xn6JsZjtGv16zM9jnk/edit?usp=sharing<br />
+''Jan 29 19:03:41'' '''Cristiano:''' (thanks Blake!)<br />
+''Jan 29 19:04:14'' '''Cristiano:''' first I would like to quickly touch on the survey and see if there are any comments<br />
+''Jan 29 19:05:08'' '''Cristiano:''' The link is in the agenda. I added a couple of questions after Chris Holmes comments<br />
+''Jan 29 19:07:04'' '''wildintellect:''' the license question isn't really clear about open use vs restricted use licenses<br />
+''Jan 29 19:07:27'' '''Cristiano:''' Do you see anything that we may want to add or remove? Should we include more open questions?<br />
+''Jan 29 19:08:07'' '''wildintellect:''' I think you just need to clarify the options or the question<br />
+''Jan 29 19:08:14'' '''Cristiano:''' OK, how should we reframe it?<br />
+''Jan 29 19:08:41'' '''wildintellect:''' well really what we want to know is what restrictions are on the data<br />
+''Jan 29 19:09:59'' '''wildintellect:''' on the accuracy question does anyone really talk about it in pixels, or is meters the more common way to discuss<br />
+''Jan 29 19:10:58'' '''wildintellect:''' Are you familiar with the local laws, should be a yes/no radio button not free form fill in<br />
+''Jan 29 19:11:07'' '''Cristiano:''' OK. Something like "Are there any restrictions on the imagery you use"?<br />
+''Jan 29 19:11:52'' '''wildintellect:''' ya that might get better answers<br />
+''Jan 29 19:11:53'' '''Cristiano:''' Pixel is more relative to any scale/resolution, but I understand it could be too technical<br />
+''Jan 29 19:12:06'' '''wildintellect:''' so is this really "User" survey<br />
+''Jan 29 19:12:19'' '''wildintellect:''' seems more like a "Provider" survery<br />
+''Jan 29 19:12:24'' '''Cristiano:''' User/providers?<br />
+''Jan 29 19:12:25'' '''wildintellect:''' with some user questions<br />
+''Jan 29 19:12:36'' '''wildintellect:''' User = a person who comes to OAM looking for images<br />
+''Jan 29 19:12:44'' '''Cristiano:''' OAM users may be providers at the same time<br />
+''Jan 29 19:12:45'' '''wildintellect:''' Provider = and org that supplies images<br />
+''Jan 29 19:13:04'' '''wildintellect:''' sure but those are 2 different surveys<br />
+''Jan 29 19:13:18'' '''wildintellect:''' and a User survey should be much more about consuming data, and less technical<br />
+''Jan 29 19:13:30'' '''BlakeGirardot:''' re: license I think the confusing one to me is "ad hoc" does that mean "proprietary" or something similar, restricted, limited license, paid use only, something like that? Basically CC, public domain or other?<br />
+''Jan 29 19:13:53'' '''wildintellect:''' BlakeGirardot, yes thats the same concern I had with that question<br />
+''Jan 29 19:14:32'' '''Cristiano:''' Ad-hoc is when e.g. Digital Globe grants a specific license for a single disaster event<br />
+''Jan 29 19:14:45'' '''BlakeGirardot:''' I see. <br />
+''Jan 29 19:14:56'' '''Cristiano:''' " it can only be use by OSM to trace for this purpose etc..."<br />
+''Jan 29 19:16:02'' '''Cristiano:''' But if we ask what restrictions there are on imagery, then we should be able to capture those situations<br />
+''Jan 29 19:16:12'' '''wildintellect:''' Do you use a permissive license: yes/no if so which one fill in. If not: what restrictions : event limited, workflow limited, group limited<br />
+''Jan 29 19:16:35'' '''wildintellect:''' DG for OSM trace would be event and workflow limited<br />
+''Jan 29 19:16:38'' '''BlakeGirardot:''' And there is an accuracy and a resolution question, one in meters one in pixels<br />
+''Jan 29 19:16:51'' '''wildintellect:''' BlakeGirardot, I think Cristiano is editing as we talk<br />
+''Jan 29 19:17:01'' '''BlakeGirardot:''' Oh :)<br />
+''Jan 29 19:17:09'' '''Cristiano:''' not yet :)<br />
+''Jan 29 19:17:09'' '''wildintellect:''' I suggested meters instead of pixels<br />
+''Jan 29 19:17:15'' '''Fraank:''' agreed<br />
+''Jan 29 19:17:40'' '''BlakeGirardot:''' Oh yes, I was just getting to that one wildintellect, I saw your comment :)<br />
+''Jan 29 19:18:01'' '''Cristiano:''' meters for resolution and accuracy as well?<br />
+''Jan 29 19:18:24'' '''wildintellect:''' either that or explain what you mean by pixel accuracy<br />
+''Jan 29 19:18:30'' '''BlakeGirardot:''' The meters one I understand, the pixels one I don't, but I am not as experienced as everyone else<br />
+''Jan 29 19:18:35'' '''BlakeGirardot:''' here.<br />
+''Jan 29 19:18:43'' '''Cristiano:''' I guess if we take the combine answer is fine, but otherwise 1 meter accuracy could mean very different things depending on the resolution<br />
+''Jan 29 19:18:57'' '''Cristiano:''' *combined<br />
+''Jan 29 19:19:11'' '''wildintellect:''' sure, but most people will know resolution off-hand<br />
+''Jan 29 19:19:43'' '''wildintellect:''' accuracy, depends on the source - KAP/HobbyDrones won't know accuracy<br />
+''Jan 29 19:19:53'' '''Cristiano:''' OK, I'll reword those two questions<br />
+''Jan 29 19:19:55'' '''wildintellect:''' at least not without a lot of effort<br />
+''Jan 29 19:20:10'' '''wildintellect:''' but resolution you can figure by measuring in GIS<br />
+''Jan 29 19:20:20'' '''wildintellect:''' once referenced<br />
+''Jan 29 19:20:27'' '''wildintellect:''' or based on a known object size<br />
+''Jan 29 19:22:25'' '''Fraank:''' Assuming uploaders will be georeferencing any imagery they upload to OAM, wont most software be able to provide a resolution?<br />
+''Jan 29 19:22:38'' '''Cristiano:''' wildintellect: going back to user vs provider, at this point I was thinking to just focus on users, but try to include situations for when the user (e.g. Red Cross) is also a provider of imagery<br />
+''Jan 29 19:23:25'' '''wildintellect:''' Fraank, yes but we want an idea of what resolution people are looking to share<br />
+''Jan 29 19:23:34'' '''Fraank:''' gotcha<br />
+''Jan 29 19:23:34'' '''Cristiano:''' yes, they should. And if we require GeoTIFF or other already-GIS format it's embedded, right?<br />
+''Jan 29 19:23:56'' '''wildintellect:''' Cristiano, having some experience with surveys - you should split them<br />
+''Jan 29 19:24:19'' '''wildintellect:''' and for people who are also providers just put a link at the bottom, also a provider take the provider survey<br />
+''Jan 29 19:24:44'' '''Cristiano:''' OK. I feel I would have many more questions for the providers :)<br />
+''Jan 29 19:24:49'' '''Cristiano:''' but I like the link idea<br />
+''Jan 29 19:25:26'' '''BlakeGirardot:''' Oh, this read to me like it was aimed at providers<br />
+''Jan 29 19:25:44'' '''Cristiano:''' OK, I'll remove the provider-ish questions and put them in a second survey<br />
+''Jan 29 19:25:53'' '''wildintellect:''' thats most of the current survey<br />
+''Jan 29 19:26:03'' '''wildintellect:''' unless you reword to focus on end usage<br />
+''Jan 29 19:26:26'' '''BlakeGirardot:''' Re reading it knowing it is for users, I understand it a bit better<br />
+''Jan 29 19:26:34'' '''wildintellect:''' I would just rename this one to Providers<br />
+''Jan 29 19:26:43'' '''wildintellect:''' and make a fresh shorter/simpler User survey<br />
+''Jan 29 19:27:00'' '''wildintellect:''' some question would be similar but worded from a different perspective<br />
+''Jan 29 19:27:44'' '''Cristiano:''' OK, maybe I am thinking more of power-users rather than generic users<br />
+''Jan 29 19:27:58'' '''Cristiano:''' and from the perspective of a user=organization<br />
+''Jan 29 19:28:56'' '''Cristiano:''' let's see someone from the Red Cross office answers this survey, telling us how they currently do it, both sharing imagery and mapping<br />
+''Jan 29 19:30:49'' '''Cristiano:''' I'm thinking of OAM not just as a search and get-layer endpoint, more like a complete system to use for uploading, searching, offline sharing<br />
+''Jan 29 19:31:05'' '''BlakeGirardot:''' So when you say sharing their imagery, that means making it available to their end users<br />
+''Jan 29 19:31:24'' '''Cristiano:''' Yes<br />
+''Jan 29 19:32:10'' '''BlakeGirardot:''' Seems like we might need to refine that language a bit, sharing imagery = making available to OAM v. providing imagery to their end users for their own uses.<br />
+''Jan 29 19:32:51'' '''Cristiano:''' so, I guess there are power users (uploaders, installers of OAM) and end-users who are just accessing the imagery<br />
+''Jan 29 19:33:23'' '''BlakeGirardot:''' But I understand your "stand alone system" as well, red cross might download and locally install a OAM-S/M node to only be used in house.<br />
+''Jan 29 19:34:55'' '''Cristiano:''' right. OAM will be both an online service as well a portable standalone tile/catalog server<br />
+''Jan 29 19:36:14'' '''Cristiano:''' OK, then if you all agree we'll try to split this in two: power users / providers survey and end-user survey<br />
+''Jan 29 19:36:15'' '''wildintellect:''' so to me uploading implies, available for all users<br />
+''Jan 29 19:36:42'' '''wildintellect:''' obviously in an offline setup, it's just for local users<br />
+''Jan 29 19:36:54'' '''Cristiano:''' yes, if you upload to the main public OAM server<br />
+''Jan 29 19:37:11'' '''Cristiano:''' or if you upload to your local OAM for your local users<br />
+''Jan 29 19:38:02'' '''Cristiano:''' end user only deal with searching and accessing imagery in their Web/GIS/mobile clients<br />
+''Jan 29 19:38:24'' '''BlakeGirardot:''' Does this make any sense: https://hackpad.com/OAM-Meeting-2-Collaboration-7QCDw6e5Kbe<br />
+''Jan 29 19:38:46'' '''BlakeGirardot:''' The list of user types I made, feel free to add/change<br />
+''Jan 29 19:39:47'' '''BlakeGirardot:''' Because I see there is also a distinction of people/orgs that use our software v. people that provide or consume the imagery only and mixes of the two<br />
+''Jan 29 19:41:03'' '''BlakeGirardot:''' Or am I misunderstanding the different ways people could "use" OAM<br />
+''Jan 29 19:41:18'' '''wildintellect:''' really there are 2 uses<br />
+''Jan 29 19:41:31'' '''wildintellect:''' you can distribute data via OAM, and you can use data from OAM<br />
+''Jan 29 19:41:44'' '''wildintellect:''' so yes someone can be both<br />
+''Jan 29 19:42:02'' '''wildintellect:''' the fact that you could do it offline isn't really a new usage<br />
+''Jan 29 19:42:04'' '''Cristiano:''' Yes, and you can do both with an online OAM or with your local OAM<br />
+''Jan 29 19:42:09'' '''Cristiano:''' right<br />
+''Jan 29 19:42:12'' '''wildintellect:''' just has slightly different working parameters<br />
+''Jan 29 19:42:47'' '''BlakeGirardot:''' Ok. I understand what you both are saying.<br />
+''Jan 29 19:42:57'' '''Cristiano:''' OK. I'll come back with a revised version of the survey, or actually 2 surveys<br />
+''Jan 29 19:43:10'' '''Cristiano:''' let's move on unless there are other comments<br />
+''Jan 29 19:44:19'' '''wildintellect:''' sounds good<br />
+''Jan 29 19:44:20'' '''Cristiano:''' Or actually, still relevant to the survey, how do you think we should coordinate for dissemination?<br />
+''Jan 29 19:44:33'' '''wildintellect:''' snowball method<br />
+''Jan 29 19:44:48'' '''wildintellect:''' you send it to target orgs, and ask them to spread it<br />
+''Jan 29 19:45:33'' '''wildintellect:''' there are 2 types of orgs - Institutional and Community<br />
+''Jan 29 19:45:35'' '''Cristiano:''' sounds good, so we don't have to compile our distro list<br />
+''Jan 29 19:45:54'' '''wildintellect:''' it can be small, the NGOs you know, a few key agencies, and then OSM, OAM, OSGeo<br />
+''Jan 29 19:45:55'' '''Cristiano:''' I guess everyone can just spread the word<br />
+''Jan 29 19:46:07'' '''Cristiano:''' OK<br />
+''Jan 29 19:46:14'' '''wildintellect:''' those last 3 will spread it pretty wide<br />
+''Jan 29 19:46:47'' '''wildintellect:''' fyi, you need more than a free account to collect more than 100 reponses on a google survey - last time I checked (should recheck)<br />
+''Jan 29 19:47:31'' '''Cristiano:''' OK, I think Hotosm pays for it, but I will double check<br />
+''Jan 29 19:48:31'' '''Cristiano:''' Onto the metadata schema<br />
+''Jan 29 19:49:23'' '''Cristiano:''' just wanted to check quickly if you have any comments there. The idea is to keep it simple to start, but make it extensible to it would include options for describing raw (!) data in the future<br />
+''Jan 29 19:50:53'' '''Cristiano:''' this schema will be the basic set used for building the catalog and it's meant for georeferenced data only<br />
+''Jan 29 19:52:19'' '''Cristiano:''' it's a pretty standard and simple set and it came mostly from previous discussion, so unless there are any comment or additions we'll use it for reference when we issue the catalog tech challenge<br />
+''Jan 29 19:52:24'' '''wildintellect:''' BBOX and Coverage should be calculated<br />
+''Jan 29 19:52:50'' '''wildintellect:''' is this metadata per collection?<br />
+''Jan 29 19:52:54'' '''Cristiano:''' Yes, as well as projection and GSD<br />
+''Jan 29 19:53:24'' '''wildintellect:''' sure and you prompt user when it can't be detected<br />
+''Jan 29 19:53:34'' '''Cristiano:''' it will be handled directly by the uploading client or come together with the GeoTiff metdata for example<br />
+''Jan 29 19:53:52'' '''Cristiano:''' this metadata is per dataset<br />
+''Jan 29 19:54:06'' '''Cristiano:''' a collection could have multiple datasets<br />
+''Jan 29 19:54:28'' '''wildintellect:''' ok getting these terms defined would be good<br />
+''Jan 29 19:54:45'' '''wildintellect:''' I was thinking collection was a batch of images that belong together<br />
+''Jan 29 19:54:54'' '''wildintellect:''' same sensor, date, etc<br />
+''Jan 29 19:54:57'' '''Cristiano:''' let's say you either have a single GeoTIFF or multiple GeoTIFF tiles<br />
+''Jan 29 19:55:10'' '''wildintellect:''' yes one record for either<br />
+''Jan 29 19:56:01'' '''wildintellect:''' type and source should include WCS and ftp(well dir of files on a web server)<br />
+''Jan 29 19:56:12'' '''Cristiano:''' in case of multiple tile, it would be enough to provide the VRT together with the metadata file<br />
+''Jan 29 19:57:13'' '''wildintellect:''' overall the metadata list seems fine<br />
+''Jan 29 19:57:29'' '''wildintellect:''' I assume we are talking RGB images only?<br />
+''Jan 29 19:57:47'' '''wildintellect:''' ah I see it at the top<br />
+''Jan 29 19:57:59'' '''Cristiano:''' Yes, RGB only. Source is actually not well defined<br />
+''Jan 29 19:58:19'' '''Cristiano:''' I'm not sure if the initial OAM should rely/point to other services<br />
+''Jan 29 19:59:55'' '''Cristiano:''' So, I'd rather include sources more like FTP, direct upload<br />
+''Jan 29 20:01:05'' '''Cristiano:''' Unless OAM is able to fetch those TMS/WMS/WCS and cache them locally for fast serving<br />
+''Jan 29 20:01:38'' '''Cristiano:''' Or it would make more sense once we have a federation of reliable OAM servers<br />
+''Jan 29 20:01:55'' '''wildintellect:''' thats an important decision to make in the model<br />
+''Jan 29 20:02:10'' '''wildintellect:''' the original idea was distrubted data, central catalog<br />
+''Jan 29 20:02:29'' '''wildintellect:''' because bandwidth and disks would be prohibitive<br />
+''Jan 29 20:03:01'' '''wildintellect:''' same data could exist on multiple nodes<br />
+''Jan 29 20:04:09'' '''Cristiano:''' yes, a CDN with multiple nodes, but to start we need to build the first node<br />
+''Jan 29 20:05:52'' '''Cristiano:''' so, I guess it makes sense to keep it, but maybe change it to something like OAM:NODE:URI<br />
+''Jan 29 20:06:55'' '''wildintellect:''' well that source list should be a relate to a list of URIs<br />
+''Jan 29 20:07:05'' '''wildintellect:''' kinda like OSM tagging<br />
+''Jan 29 20:07:15'' '''wildintellect:''' you can pick a type, and give the uri<br />
+''Jan 29 20:07:22'' '''wildintellect:''' and do it as many times as you want<br />
+''Jan 29 20:07:41'' '''wildintellect:''' and if someone copies the data to another node, just add another entry<br />
+''Jan 29 20:08:27'' '''Cristiano:''' OK, that should work. I'm just not sure WCS or FTP would work in this case<br />
+''Jan 29 20:08:55'' '''Cristiano:''' Source would probably be just a list of TMS endpoints<br />
+''Jan 29 20:10:52'' '''Cristiano:''' OK, we'll work on that. Let's jump to the catalog design.<br />
+''Jan 29 20:12:24'' '''Cristiano:''' I kinda have an idea of the main features, but I was wondering what you guys think and how you envision it<br />
+''Jan 29 20:12:57'' '''Cristiano:''' Indexing, search, filtering and display?<br />
+''Jan 29 20:14:12'' '''wildintellect:''' that covers the basics<br />
+''Jan 29 20:14:18'' '''Cristiano:''' Trying to keep it lightweight to work both online, sourcing all OAM nodes and offline indexing local data only<br />
+''Jan 29 20:14:47'' '''wildintellect:''' though display is less critical, display of bounding boxes is useful<br />
+''Jan 29 20:15:01'' '''wildintellect:''' look at earthexplorer.usgs.gov<br />
+''Jan 29 20:15:36'' '''wildintellect:''' not the best example of what to do, but the ability to see the overview outlines of data is useful<br />
+''Jan 29 20:16:01'' '''Cristiano:''' anyone familiar with CKAN or elasticsearch?<br />
+''Jan 29 20:16:17'' '''Cristiano:''' yes, we should have footprints/bboxes displayed<br />
+''Jan 29 20:16:50'' '''Cristiano:''' so, there needs to be some vector rendering map engine as well<br />
+''Jan 29 20:17:27'' '''wildintellect:''' my coworkers installed CKAN<br />
+''Jan 29 20:17:36'' '''wildintellect:''' but I haven't directly used it myself<br />
+''Jan 29 20:17:56'' '''wildintellect:''' I think Angelos from OSGeolive might be familiar since data.gov is ckan<br />
+''Jan 29 20:18:13'' '''wildintellect:''' well vector rendering is just js in a browser<br />
+''Jan 29 20:18:30'' '''wildintellect:''' and the bboxes can actually be WMS<br />
+''Jan 29 20:18:34'' '''wildintellect:''' with transparency<br />
+''Jan 29 20:19:18'' '''Cristiano:''' oh, that's right, we could just do the vector rendering in the browser directly<br />
+''Jan 29 20:19:58'' '''Cristiano:''' how would the data be stored so that js can access it? especially with larger catalogs?<br />
+''Jan 29 20:20:52'' '''Cristiano:''' catalog engine passing geojson out of the local db for each request?<br />
+''Jan 29 20:21:54'' '''wildintellect:''' pycsw can output bbox I think<br />
+''Jan 29 20:22:00'' '''wildintellect:''' probably as geojson<br />
+''Jan 29 20:22:10'' '''Cristiano:''' (I will contact Angelos - did he work directly on data.gov?)<br />
+''Jan 29 20:22:18'' '''wildintellect:''' no he's contract<br />
+''Jan 29 20:22:25'' '''Cristiano:''' OK<br />
+''Jan 29 20:22:36'' '''wildintellect:''' he works for a univ in greece somewhere<br />
+''Jan 29 20:23:13'' '''wildintellect:''' I'll send you his email address<br />
+''Jan 29 20:23:25'' '''BlakeGirardot:''' Did you see the libra browser for LandSat seedbox released last week?<br />
+''Jan 29 20:23:44'' '''Cristiano:''' OK, great.<br />
+''Jan 29 20:23:58'' '''BlakeGirardot:''' I am not suggesting it, but it is a pretty nice catalog browser<br />
+''Jan 29 20:23:59'' '''BlakeGirardot:''' http://libra.developmentseed.org/<br />
+''Jan 29 20:24:11'' '''BlakeGirardot:''' not seedbox, developmentseed<br />
+''Jan 29 20:25:48'' '''Cristiano:''' very nice! Is it open source?<br />
+''Jan 29 20:26:06'' '''BlakeGirardot:''' I think it is, might be very landsat centric<br />
+''Jan 29 20:26:27'' '''BlakeGirardot:''' http://www.developmentseed.org/blog/2015/01/22/announcing-libra/<br />
+''Jan 29 20:27:31'' '''wildintellect:''' its possible, talk to the mapbox people (mapbox came out of devseed)<br />
+''Jan 29 20:28:25'' '''Cristiano:''' Landsat is just any other imagery dataset, we should def look into it<br />
+''Jan 29 20:29:48'' '''wildintellect:''' sure you can make a general 30m resolution RGB of the world with it<br />
+''Jan 29 20:30:19'' '''wildintellect:''' though it's a little tricky for some uses in that regard<br />
+''Jan 29 20:30:48'' '''wildintellect:''' fyi we already have 1m airphoto coverage of the US available to use<br />
+''Jan 29 20:30:54'' '''wildintellect:''' from the previous OAM attempts<br />
+''Jan 29 20:31:12'' '''Cristiano:''' Yes, and newer NAIP as well<br />
+''Jan 29 20:31:43'' '''Cristiano:''' I was just saying to look into that libra browser code if it's availble<br />
+''Jan 29 20:32:21'' '''BlakeGirardot:''' I'll look into it. I think it is a nice lightweight and user friendly interface<br />
+''Jan 29 20:32:25'' '''Cristiano:''' we don't want to re-invest the wheel and optimize resources<br />
+''Jan 29 20:34:57'' '''Cristiano:''' With OAM though we would probably want to put those overviews on the map<br />
+''Jan 29 20:35:17'' '''Cristiano:''' no need for using part of the screen for it<br />
+''Jan 29 20:35:58'' '''Cristiano:''' and bounding boxes (or footprints) would probably be more complex polygons than Landsat scenes<br />
+''Jan 29 20:36:13'' '''wildintellect:''' ?<br />
+''Jan 29 20:36:23'' '''wildintellect:''' bbox is a rectangle with 4 points<br />
+''Jan 29 20:36:51'' '''Cristiano:''' Sorry, meant to say coverage<br />
+''Jan 29 20:36:52'' '''wildintellect:''' the downside of overlaying the data, is it becomes hard to read<br />
+''Jan 29 20:37:32'' '''Cristiano:''' what becomes hard to read?<br />
+''Jan 29 20:37:47'' '''wildintellect:''' the screen<br />
+''Jan 29 20:38:08'' '''wildintellect:''' well that and you'll need a WMS or tile server to provide the landsat or other image overlay<br />
+''Jan 29 20:39:25'' '''Cristiano:''' Well, we have the OAM TMS :-)<br />
+''Jan 29 20:39:41'' '''Cristiano:''' I'm thinking more like https://earthdata.nasa.gov/labs/worldview/<br />
+''Jan 29 20:39:56'' '''Cristiano:''' where you see the imagery on the map directly as you browse<br />
+''Jan 29 20:40:14'' '''Cristiano:''' then you can change search params and see the data change on the map directly<br />
+''Jan 29 20:40:37'' '''Cristiano:''' but there would always be some base layer for reference<br />
+''Jan 29 20:40:50'' '''Cristiano:''' (Landsat or NAIP, etc)<br />
+''Jan 29 20:42:16'' '''Cristiano:''' OK. Let's think about it and come back with specific examples/designs/mockups next week<br />
+''Jan 29 20:42:45'' '''Cristiano:''' we would like to publish the first OAM Tech Challenge soon, by mid February<br />
+''Jan 29 20:43:24'' '''BlakeGirardot:''' Ok.<br />
+''Jan 29 20:43:27'' '''Cristiano:''' so, we need a semi-defined list of features by then :)<br />
+''Jan 29 20:44:09'' '''Cristiano:''' Thank you guys for participating today, lots of good ideas<br />
+''Jan 29 20:44:23'' '''wildintellect:''' Cristiano, it's a nice idea but I would put live map viewing lower on the list of priorities<br />
+''Jan 29 20:44:36'' '''wildintellect:''' being able to find and get the data is higher<br />
+''Jan 29 20:44:57'' '''Cristiano:''' OK, makes sense<br />
+''Jan 29 20:45:34'' '''Cristiano:''' we'll start with BBOXes first, then coverages (polygon), then full imagery<br />
+''Jan 29 20:46:09'' '''Cristiano:''' Blake: you captured the meeting log? Let us know when it's posted<br />
+''Jan 29 20:46:18'' '''BlakeGirardot:''' Ok, will do<br />
+''Jan 29 20:46:25'' '''Cristiano:''' Thank you and have a good rest of the day!<br />
+''Jan 29 20:46:32'' '''BlakeGirardot:''' Thank you Cristiano and wildintellect <br />
+''Jan 29 20:46:37'' '''BlakeGirardot:''' and Fraank <br />
